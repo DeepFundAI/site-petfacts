@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AAFCO 2024 PFLM & 21 CFR Part 501 Guide — Formulas & PDP Calculator</title>
+  <meta name="description" content="Reference guide for AAFCO 2024 Pet Food Label Modernization (PFLM), Total Carbohydrate & Modified Atwater ME equations, 21 CFR 501.4 no-2%-exemption rule, and 501.105(i) PDP net-quantity height tiers.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://petfacts.deepfundai.com/aafco-pflm-guide/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AAFCO 2024 PFLM & 21 CFR Part 501 Guide — Formulas & PDP Calculator">
+  <meta property="og:description" content="Reference guide for AAFCO 2024 Pet Food Label Modernization (PFLM), Total Carbohydrate & Modified Atwater ME equations, 21 CFR 501.4 no-2%-exemption rule, and 501.105(i) PDP net-quantity height tiers.">
+  <meta property="og:url" content="https://petfacts.deepfundai.com/aafco-pflm-guide/">
+  <meta property="og:image" content="https://petfacts.deepfundai.com/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AAFCO 2024 PFLM & 21 CFR Part 501 Guide — Formulas & PDP Calculator">
+  <meta name="twitter:description" content="Reference guide for AAFCO 2024 Pet Food Label Modernization (PFLM), Total Carbohydrate & Modified Atwater ME equations, 21 CFR 501.4 no-2%-exemption rule, and 501.105(i) PDP net-quantity height tiers.">
+  <meta name="twitter:image" content="https://petfacts.deepfundai.com/og-cover.jpg">
+  <link rel="stylesheet" href="../css/petfacts.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <div class="brand-mark" aria-hidden="true">PET</div>
+        <div>
+          <span class="brand-title">PetFacts Local</span>
+          <span class="brand-sub">AAFCO 2024 PFLM &amp; 21 CFR Part 501 · Offline Prepress v1.0.0</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary navigation">
+        <a class="nav-pill" href="../">Pet Nutrition Facts</a>
+        <a class="nav-pill" href="../batch-csv/">Batch CSV</a>
+        <a class="nav-pill active" href="../aafco-pflm-guide/">AAFCO PFLM Guide</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-wrap">
+    <div class="disclosure-strip">AAFCO 2024 PFLM Transition & No-Hybrid Rule: US states are adopting Pet Food Label Modernization over a ~6-year window (~2029-2030). State feed officials strictly forbid hybrid labels — use EITHER full PFLM Pet Nutrition Facts OR full Legacy Guaranteed Analysis on a package, never both.</div>
+    
+<section class="hero-banner">
+  <div>
+    <h1>AAFCO 2024 Pet Food Label Modernization (PFLM) &amp; 21 CFR Part 501 Reference</h1>
+    <p>Authoritative formulas, state transition guidance, prohibited claims checklist, and interactive 21 CFR 501.105(i) Principal Display Panel (PDP) net-quantity height calculator.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2 class="card-title">Interactive 21 CFR &sect; 501.105(i) PDP Net Quantity Calculator</h2>
+  <div class="form-grid">
+    <label class="field">PDP Area (sq in)
+      <input type="number" step="0.1" id="g-pdp-area" value="24">
+    </label>
+    <label class="field">Net Quantity Text (US + Metric, case-insensitive units)
+      <input type="text" id="g-netqty-text" value="NET WT 12 fl. oz. (355 ml)">
+    </label>
+  </div>
+  <div id="g-pdp-result" class="status-line mt-8"></div>
+  <div class="table-wrap mt-10">
+    <table class="data-table">
+      <thead><tr><th>PDP Area Tier</th><th>Min Physical Height</th><th>Min Height (pt)</th><th>Helvetica Bold Caps</th><th>Helvetica Mixed Lowercase</th></tr></thead>
+      <tbody>
+        <tr><td>&lt;= 5 sq in</td><td>1/16"</td><td>4.5 pt</td><td>&gt;= 6.3 pt</td><td>&gt;= 8.6 pt</td></tr>
+        <tr><td>&gt; 5 to 25 sq in</td><td>1/8"</td><td>9.0 pt</td><td>&gt;= 12.6 pt</td><td>&gt;= 17.2 pt</td></tr>
+        <tr><td>&gt; 25 to 100 sq in</td><td>3/16"</td><td>13.5 pt</td><td>&gt;= 18.8 pt</td><td>&gt;= 25.8 pt</td></tr>
+        <tr><td>&gt; 100 to 400 sq in</td><td>1/4"</td><td>18.0 pt</td><td>&gt;= 25.1 pt</td><td>&gt;= 34.4 pt</td></tr>
+        <tr><td>&gt; 400 sq in</td><td>1/2"</td><td>36.0 pt</td><td>&gt;= 50.2 pt</td><td>&gt;= 68.8 pt</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2 class="card-title">Core Regulatory &amp; Mathematical Pillars</h2>
+  <div class="guide-grid">
+    <div class="guide-card">
+      <h3>1. Strict No-Hybrid Rule</h3>
+      <p>States adopting AAFCO 2024 PFLM (e.g. WAC 16-252) run a ~6-year transition (~2029-2030). Never combine a PFLM Pet Nutrition Facts box with Legacy Guaranteed Analysis statements on the same package.</p>
+    </div>
+    <div class="guide-card">
+      <h3>2. PFLM Total Carbohydrate &dagger;</h3>
+      <p><span class="inline-code">Total Carb (max %) = 100 - (Protein + Fat + Moisture + Ash)</span>. Dietary Fiber (max %) appears indented beneath Total Carbohydrate and must never exceed Total Carbohydrate.</p>
+    </div>
+    <div class="guide-card">
+      <h3>3. Modified Atwater ME (PF9)</h3>
+      <p><span class="inline-code">NFE = 100 - (CP + CF + CrudeFiber + Moisture + Ash)</span>. <span class="inline-code">ME (kcal/kg) = round(10 * (3.5*CP + 8.5*CF + 3.5*NFE))</span>. Omit &dagger; on calories only when substantiated by lab or feeding-trial data.</p>
+    </div>
+    <div class="guide-card">
+      <h3>4. No 2% Exemption (21 CFR 501.4)</h3>
+      <p>Unlike human food (21 CFR 101.4(a)(2)), animal food has NO "Contains 2% or less" exemption. Every ingredient must be declared in strict descending order of predominance by weight.</p>
+    </div>
+    <div class="guide-card">
+      <h3>5. Moisture &gt; 78% &amp; Large-Dog 70 lbs</h3>
+      <p>Moisture &gt; 78% requires a qualifying term (stew, gravy, sauce, broth, aspic, juice, soup, gel, in water) in the product name. Dog Growth / All Life Stages requires choosing "including" or "except for" large size dogs (70 lbs. or more).</p>
+    </div>
+    <div class="guide-card">
+      <h3>6. Prohibited Claims &amp; Human Grade</h3>
+      <p>AAFCO never approves or certifies products. Disease claims (arthritis, cancer, UTI, cures/treats/prevents) are unapproved drugs under 21 U.S.C. 321(g). "Human Grade" requires full 21 CFR Part 117 compliance; partial ingredient claims are prohibited.</p>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer class="footer-bar">
+    <div><strong>PetFacts Local v1.0.0</strong> · 100% Free Client-Side Prepress · Zero Upload · Zero Tracking · CSP <span class="inline-code">connect-src 'none'</span> · Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></div>
+    <div class="footer-disclaimer">Offline prepress &amp; compliance utility aligned with AAFCO 2024 Pet Food Label Modernization (PFLM / WAC 16-252) and US FDA 21 CFR Part 501 (501.4, 501.5, 501.105). Formulas stay on your device. Always confirm state feed registration before commercial print runs.</div>
+  </footer>
+  <script type="module" src="../js/app-guide.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "appName": "PetFacts Local",
+  "version": "1.0.0",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "AAFCO 2024 Pet Food Label Modernization (PFLM / WAC 16-252)",
+    "US FDA 21 CFR § 501.4 (Strict Descending Weight Ingredients, No 2% Exemption)",
+    "US FDA 21 CFR § 501.5 (Name & Place of Business Qualifier)",
+    "US FDA 21 CFR § 501.105(i) (PDP Net Quantity Dual-Unit & Height Tiers)",
+    "AAFCO PF9 Modified Atwater Metabolizable Energy Equation"
+  ],
+  "pflmTransitionNotice": "AAFCO 2024 PFLM Transition & No-Hybrid Rule: US states are adopting Pet Food Label Modernization over a ~6-year window (~2029-2030). State feed officials strictly forbid hybrid labels — use EITHER full PFLM Pet Nutrition Facts OR full Legacy Guaranteed Analysis on a package, never both."
+}

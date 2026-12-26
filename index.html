@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetFacts Local | AAFCO 2024 Pet Nutrition Facts & 21 CFR 501 Prepress</title>
+  <meta name="description" content="Free 100% offline AAFCO 2024 PFLM Pet Nutrition Facts and Legacy Guaranteed Analysis vector PDF/SVG generator with Modified Atwater ME, 21 CFR 501 compliance blocks, and Safe Handling icons.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://petfacts.deepfundai.com/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PetFacts Local | AAFCO 2024 Pet Nutrition Facts & 21 CFR 501 Prepress">
+  <meta property="og:description" content="Free 100% offline AAFCO 2024 PFLM Pet Nutrition Facts and Legacy Guaranteed Analysis vector PDF/SVG generator with Modified Atwater ME, 21 CFR 501 compliance blocks, and Safe Handling icons.">
+  <meta property="og:url" content="https://petfacts.deepfundai.com/">
+  <meta property="og:image" content="https://petfacts.deepfundai.com/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PetFacts Local | AAFCO 2024 Pet Nutrition Facts & 21 CFR 501 Prepress">
+  <meta name="twitter:description" content="Free 100% offline AAFCO 2024 PFLM Pet Nutrition Facts and Legacy Guaranteed Analysis vector PDF/SVG generator with Modified Atwater ME, 21 CFR 501 compliance blocks, and Safe Handling icons.">
+  <meta name="twitter:image" content="https://petfacts.deepfundai.com/og-cover.jpg">
+  <link rel="stylesheet" href="./css/petfacts.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <div class="brand-mark" aria-hidden="true">PET</div>
+        <div>
+          <span class="brand-title">PetFacts Local</span>
+          <span class="brand-sub">AAFCO 2024 PFLM &amp; 21 CFR Part 501 · Offline Prepress v1.0.0</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary navigation">
+        <a class="nav-pill active" href="./">Pet Nutrition Facts</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV</a>
+        <a class="nav-pill" href="./aafco-pflm-guide/">AAFCO PFLM Guide</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-wrap">
+    <div class="disclosure-strip">AAFCO 2024 PFLM Transition & No-Hybrid Rule: US states are adopting Pet Food Label Modernization over a ~6-year window (~2029-2030). State feed officials strictly forbid hybrid labels — use EITHER full PFLM Pet Nutrition Facts OR full Legacy Guaranteed Analysis on a package, never both.</div>
+    
+<section class="hero-banner">
+  <div>
+    <h1>AAFCO 2024 Pet Nutrition Facts &amp; 21 CFR Part 501 Label Prepress</h1>
+    <p>100% offline browser vector generator for indie pet food, treat, and topper makers. Pure #000000 PDF/SVG with exact 2x title-to-body typography, Modified Atwater ME, and hard regulatory blocks.</p>
+  </div>
+  <div class="badge-row">
+    <span class="badge ok">Zero Formula Upload</span>
+    <span class="badge">2x Title / &gt;= 6 pt Body</span>
+    <span class="badge neutral">Pure #000000 Vector</span>
+  </div>
+</section>
+
+<div class="grid-main">
+  <div>
+    <section class="card">
+      <h2 class="card-title">1. Quick Presets &amp; Label Mode <span class="muted-txt">Do Not Mix PFLM &amp; Legacy</span></h2>
+      <div class="mode-bar" role="group" aria-label="Label format mode">
+        <button type="button" class="mode-btn active" data-mode="pflm">
+          <strong>AAFCO 2024 PFLM (Pet Nutrition Facts)</strong>
+          <span>Modernized box, Total Carbohydrate &dagger;, Dietary Fiber indent, calories/unit</span>
+        </button>
+        <button type="button" class="mode-btn" data-mode="legacy">
+          <strong>Legacy Guaranteed Analysis (Pre-PFLM)</strong>
+          <span>Traditional GA box + separate Calorie Content &amp; Adequacy block</span>
+        </button>
+      </div>
+      <div id="preset-chips" class="chip-group"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">2. Product Identity, PDP Net Quantity &amp; Species</h2>
+      <div class="form-grid">
+        <label class="field span-full">Product Name (Include stew/gravy/broth if Moisture &gt; 78%)
+          <input type="text" id="f-productName" autocomplete="off">
+        </label>
+        <label class="field span-full">Intended Use Statement (PDP Lower Panel)
+          <input type="text" id="f-intendedUse" autocomplete="off">
+        </label>
+        <label class="field">Species / Box Heading
+          <select id="f-species">
+            <option value="dog">Dog (Pet Nutrition Facts)</option>
+            <option value="cat">Cat (Pet Nutrition Facts)</option>
+            <option value="specialty_pet">Specialty Pet (Specialty Pet Nutrition Facts)</option>
+          </select>
+        </label>
+        <label class="field">Typography Scale (Strict 2x Title / Body)
+          <select id="f-fontPresetId">
+            <option value="standard">Standard (14 pt Title / 7 pt Body)</option>
+            <option value="large">Large (16 pt Title / 8 pt Body)</option>
+            <option value="compact">Compact Min (12 pt Title / 6 pt Body)</option>
+          </select>
+        </label>
+        <label class="field">Net Quantity (US + Metric, e.g. NET WT 5 LB (2.27 kg))
+          <input type="text" id="f-netQtyText" autocomplete="off">
+        </label>
+        <label class="field">Principal Display Panel (PDP) Area (sq in)
+          <input type="number" step="0.1" id="f-pdpAreaSqIn">
+        </label>
+      </div>
+      <div id="pdp-tier-summary" class="muted-txt mt-8"></div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">3. Household Unit, Proximate Analysis &amp; Modified Atwater ME</h2>
+      <div class="form-grid">
+        <label class="field">Household Unit Label
+          <input type="text" id="f-unitLabel" autocomplete="off">
+        </label>
+        <label class="field">Unit Weight (grams)
+          <input type="number" step="0.1" id="f-unitGrams">
+        </label>
+      </div>
+      <div class="form-grid-3 mt-8">
+        <label class="field">Protein (min %)
+          <input type="number" step="0.1" id="f-proteinPct">
+        </label>
+        <label class="field">Fat (min %)
+          <input type="number" step="0.1" id="f-fatPct">
+        </label>
+        <label class="field">Moisture (max %)
+          <input type="number" step="0.1" id="f-moisturePct">
+        </label>
+        <label class="field">Ash (as-fed %)
+          <input type="number" step="0.1" id="f-ashPct">
+        </label>
+        <label class="field" id="wrap-dietaryFiber">Dietary Fiber (max %)
+          <input type="number" step="0.1" id="f-dietaryFiberPct">
+        </label>
+        <label class="field">Crude Fiber (max %, for NFE/GA)
+          <input type="number" step="0.1" id="f-crudeFiberPct">
+        </label>
+      </div>
+      <div class="form-grid mt-8">
+        <label class="field">Calorie Determination Method
+          <select id="f-calorieMethod">
+            <option value="calculated">Modified Atwater Equation (Calculated &dagger;)</option>
+            <option value="lab">Lab Bomb Calorimetry Override (No &dagger; on Calories)</option>
+            <option value="feeding_trial">Feeding Trial ME Override (No &dagger; on Calories)</option>
+          </select>
+        </label>
+        <label class="field hidden" id="wrap-labMe">Lab / Feeding-Trial ME (kcal/kg)
+          <input type="number" step="1" id="f-labMeKcalPerKg">
+        </label>
+      </div>
+      <div class="sub-label">Optional Nutrient Guarantees (e.g. Taurine, Calcium, Omega-6)</div>
+      <div id="opt-guarantees-list" class="row-editor"></div>
+      <button type="button" class="btn btn-sm mt-8" id="btn-add-opt">+ Add Optional Guarantee</button>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">4. Nutritional Adequacy, Ingredients (21 CFR 501.4) &amp; Manufacturer</h2>
+      <div class="form-grid">
+        <label class="field">Life Stage / Adequacy Purpose
+          <select id="f-adequacyStage">
+            <option value="adult_maintenance">Adult Maintenance (Complete &amp; Balanced)</option>
+            <option value="growth">Growth / Puppy or Kitten (Complete &amp; Balanced)</option>
+            <option value="all_life_stages">All Life Stages (Complete &amp; Balanced)</option>
+            <option value="intermittent">Intermittent / Supplemental Only (Treats &amp; Toppers)</option>
+          </select>
+        </label>
+        <label class="field">Substantiation Method
+          <select id="f-adequacyMethod">
+            <option value="formulation">AAFCO Nutrient Profile Formulation</option>
+            <option value="feeding_trial">AAFCO Animal Feeding Tests</option>
+          </select>
+        </label>
+        <label class="field span-full hidden" id="wrap-largeDogClause">Large-Size Dog Growth Clause (70 lbs. or more as an adult — REQUIRED)
+          <select id="f-largeDogClause">
+            <option value="na">-- Select Required Large-Dog Clause --</option>
+            <option value="including_large">...including growth of large size dogs (70 lbs. or more as an adult)</option>
+            <option value="except_large">...except for growth of large size dogs (70 lbs. or more as an adult)</option>
+          </select>
+        </label>
+        <label class="field span-full">Ingredients (Strict Descending Weight Order — NO "Contains 2% or less")
+          <textarea rows="3" id="f-ingredients"></textarea>
+        </label>
+        <label class="field">Responsible Party Qualifier (21 CFR 501.5)
+          <select id="f-entityQualifier">
+            <option value="manufactured_by">Manufactured by (Actual Manufacturer)</option>
+            <option value="manufactured_for">Manufactured for (Private Label / Co-Packed)</option>
+            <option value="distributed_by">Distributed by (Distributor)</option>
+          </select>
+        </label>
+        <label class="field">Company Legal Name
+          <input type="text" id="f-companyName" autocomplete="off">
+        </label>
+        <label class="field span-full">Street Address, City, State &amp; ZIP
+          <input type="text" id="f-companyAddress" autocomplete="off">
+        </label>
+      </div>
+      <div class="check-row">
+        <label class="check-label"><input type="checkbox" id="f-includeSafeHandling"> Include PFLM Safe Handling &amp; Storage Vector Box</label>
+        <label class="check-label"><input type="checkbox" id="f-humanGradeAttested"> Attest 21 CFR Part 117 Human-Food Facility &amp; 100% Edible (only if claiming "Human Grade")</label>
+      </div>
+      <div id="wrap-safeHandling" class="mt-8 hidden">
+        <div class="sub-label">Pure-Black Vector Safe Handling Icons</div>
+        <div id="sh-icons-grid" class="check-row"></div>
+        <label class="field mt-8">Safe Handling Instructions
+          <textarea rows="2" id="f-safeHandlingNote"></textarea>
+        </label>
+      </div>
+    </section>
+  </div>
+
+  <aside class="sticky-col">
+    <section class="card">
+      <h2 class="card-title">Live Preflight &amp; Vector Proof <span id="status-badge" class="badge ok">PREFLIGHT PASS</span></h2>
+      <div class="kpi-strip">
+        <div class="kpi-box"><span>Metabolizable Energy</span><strong id="kpi-me">--</strong></div>
+        <div class="kpi-box"><span>Per Household Unit</span><strong id="kpi-cal-unit">--</strong></div>
+        <div class="kpi-box"><span>Total Carbohydrate &dagger;</span><strong id="kpi-carb">--</strong></div>
+      </div>
+      <div class="sub-label">Die-Cut Size (Zero-Shrink Gate)</div>
+      <div id="die-chips" class="chip-group"></div>
+      <ul id="compliance-alerts" class="alert-list mt-8"></ul>
+      <div id="svg-stage" class="svg-stage mt-10"></div>
+      <div class="export-grid mt-10">
+        <button type="button" class="btn btn-primary" id="btn-pdf">Download Vector PDF</button>
+        <button type="button" class="btn btn-dark" id="btn-svg">Download Pure-Black SVG</button>
+        <button type="button" class="btn" id="btn-png">Download 300 DPI PNG</button>
+        <button type="button" class="btn" id="btn-json-export">Save JSON Backup</button>
+        <label class="btn file-btn span-full">Import JSON Backup<input type="file" id="f-json-import" accept=".json,application/json"></label>
+      </div>
+      <div id="export-status" class="status-line mt-8 hidden"></div>
+    </section>
+  </aside>
+</div>
+
+  </main>
+  <footer class="footer-bar">
+    <div><strong>PetFacts Local v1.0.0</strong> · 100% Free Client-Side Prepress · Zero Upload · Zero Tracking · CSP <span class="inline-code">connect-src 'none'</span> · Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></div>
+    <div class="footer-disclaimer">Offline prepress &amp; compliance utility aligned with AAFCO 2024 Pet Food Label Modernization (PFLM / WAC 16-252) and US FDA 21 CFR Part 501 (501.4, 501.5, 501.105). Formulas stay on your device. Always confirm state feed registration before commercial print runs.</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs"></script>
+</body>
+</html>

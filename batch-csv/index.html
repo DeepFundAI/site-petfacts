@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batch CSV Pet Nutrition Facts — 100 SKUs Free Offline US Letter PDF</title>
+  <meta name="description" content="Audit and print up to 100 pet food & treat SKUs offline onto US Letter 2-up vector PDF sheets with 6.00 in / 150.0 mm calibration rulers.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://petfacts.deepfundai.com/batch-csv/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV Pet Nutrition Facts — 100 SKUs Free Offline US Letter PDF">
+  <meta property="og:description" content="Audit and print up to 100 pet food & treat SKUs offline onto US Letter 2-up vector PDF sheets with 6.00 in / 150.0 mm calibration rulers.">
+  <meta property="og:url" content="https://petfacts.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://petfacts.deepfundai.com/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV Pet Nutrition Facts — 100 SKUs Free Offline US Letter PDF">
+  <meta name="twitter:description" content="Audit and print up to 100 pet food & treat SKUs offline onto US Letter 2-up vector PDF sheets with 6.00 in / 150.0 mm calibration rulers.">
+  <meta name="twitter:image" content="https://petfacts.deepfundai.com/og-cover.jpg">
+  <link rel="stylesheet" href="../css/petfacts.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <div class="brand-mark" aria-hidden="true">PET</div>
+        <div>
+          <span class="brand-title">PetFacts Local</span>
+          <span class="brand-sub">AAFCO 2024 PFLM &amp; 21 CFR Part 501 · Offline Prepress v1.0.0</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary navigation">
+        <a class="nav-pill" href="../">Pet Nutrition Facts</a>
+        <a class="nav-pill active" href="../batch-csv/">Batch CSV</a>
+        <a class="nav-pill" href="../aafco-pflm-guide/">AAFCO PFLM Guide</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page-wrap">
+    <div class="disclosure-strip">AAFCO 2024 PFLM Transition & No-Hybrid Rule: US states are adopting Pet Food Label Modernization over a ~6-year window (~2029-2030). State feed officials strictly forbid hybrid labels — use EITHER full PFLM Pet Nutrition Facts OR full Legacy Guaranteed Analysis on a package, never both.</div>
+    
+<section class="hero-banner">
+  <div>
+    <h1>Batch CSV Pet Nutrition Facts &amp; Legacy GA Print Sheets (Up to 100 SKUs)</h1>
+    <p>Audit and impose up to 100 pet food SKUs offline onto US Letter 2-up vector PDF sheets with 6.00 in / 150.0 mm calibration rulers. Each row preserves its own PFLM or Legacy mode.</p>
+  </div>
+  <div class="badge-row">
+    <span class="badge ok">100 SKUs Offline</span>
+    <span class="badge">Per-Row Mode Preserved</span>
+    <span class="badge neutral">US Letter 2-Up + Rulers</span>
+  </div>
+</section>
+
+<div class="grid-main">
+  <div>
+    <section class="card">
+      <h2 class="card-title">1. Shared Manufacturer &amp; Print Header (Hot-Updates All Rows)</h2>
+      <div class="form-grid">
+        <label class="field">Typography Scale (Strict 2x Title)
+          <select id="b-fontPresetId">
+            <option value="standard">Standard (14 pt Title / 7 pt Body)</option>
+            <option value="compact">Compact Min (12 pt Title / 6 pt Body)</option>
+            <option value="large">Large (16 pt Title / 8 pt Body)</option>
+          </select>
+        </label>
+        <label class="field">Responsible Party Qualifier
+          <select id="b-entityQualifier">
+            <option value="manufactured_for">Manufactured for</option>
+            <option value="manufactured_by">Manufactured by</option>
+            <option value="distributed_by">Distributed by</option>
+          </select>
+        </label>
+        <label class="field">Company Name
+          <input type="text" id="b-companyName" value="Meadow Ridge Pet Nutrition LLC">
+        </label>
+        <label class="field">Street, City, State &amp; ZIP
+          <input type="text" id="b-companyAddress" value="410 Cedar Creek Rd, Bozeman, MT 59715">
+        </label>
+      </div>
+      <div class="check-row">
+        <label class="check-label"><input type="checkbox" id="b-includeSafeHandling"> Add Safe Handling Box to Every SKU</label>
+      </div>
+      <label class="field mt-8">Shared Safe Handling Note (optional)
+        <input type="text" id="b-safeHandlingNote" value="Store sealed in a cool, dry place. Wash bowls daily.">
+      </label>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title">2. Paste or Upload SKU CSV</h2>
+      <div class="chip-group">
+        <button type="button" class="btn btn-sm btn-primary" id="btn-parse-csv">Audit &amp; Refresh Batch</button>
+        <button type="button" class="btn btn-sm" id="btn-load-valid">Load 5-SKU Valid Sample</button>
+        <button type="button" class="btn btn-sm" id="btn-load-adv">Load Adversarial Sample (4 Blocked)</button>
+        <button type="button" class="btn btn-sm" id="btn-dl-template">Download CSV Template</button>
+        <label class="btn btn-sm file-btn">Upload .CSV<input type="file" id="f-csv-upload" accept=".csv,text/csv"></label>
+      </div>
+      <textarea id="csv-input" class="csv-box mt-8" spellcheck="false"></textarea>
+      <div id="batch-status" class="status-line mt-8 hidden"></div>
+    </section>
+  </div>
+
+  <aside class="sticky-col">
+    <section class="card">
+      <h2 class="card-title">Selected SKU Proof &amp; Batch Export</h2>
+      <div id="batch-summary" class="badge-row"></div>
+      <div id="batch-preview-stage" class="svg-stage mt-10"></div>
+      <button type="button" class="btn btn-primary mt-10" id="btn-batch-pdf" style="width:100%;">Export Ready SKUs as US Letter 2-Up PDF</button>
+    </section>
+  </aside>
+</div>
+
+<section class="card">
+  <h2 class="card-title">3. Row-by-Row Compliance Audit Queue</h2>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr><th>Row</th><th>SKU</th><th>Mode</th><th>Product Name</th><th>Status</th><th>Audit Details</th><th>Action</th></tr>
+      </thead>
+      <tbody id="batch-tbody"></tbody>
+    </table>
+  </div>
+</section>
+
+  </main>
+  <footer class="footer-bar">
+    <div><strong>PetFacts Local v1.0.0</strong> · 100% Free Client-Side Prepress · Zero Upload · Zero Tracking · CSP <span class="inline-code">connect-src 'none'</span> · Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></div>
+    <div class="footer-disclaimer">Offline prepress &amp; compliance utility aligned with AAFCO 2024 Pet Food Label Modernization (PFLM / WAC 16-252) and US FDA 21 CFR Part 501 (501.4, 501.5, 501.105). Formulas stay on your device. Always confirm state feed registration before commercial print runs.</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs"></script>
+</body>
+</html>

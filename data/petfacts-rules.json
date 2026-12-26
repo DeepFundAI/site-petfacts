@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "transitionNotice": "AAFCO 2024 Pet Food Label Modernization (PFLM) Notice: States are adopting PFLM over a ~6-year transition window (~2029-2030). State feed officials strictly prohibit hybrid labels: use EITHER full PFLM Pet Nutrition Facts OR full Legacy Guaranteed Analysis — never mix both on one package.",
+  "moistureTerms": [
+    "stew", "gravy", "sauce", "broth", "aspic", "juice", "soup", "gel", "in water"
+  ],
+  "pdpTiers": [
+    { "id": "t1", "maxSqIn": 5, "label": "<= 5 sq in", "fraction": "1/16\"", "minHeightPt": 4.5, "minCapsPt": 6.3, "minMixedPt": 8.6 },
+    { "id": "t2", "maxSqIn": 25, "label": "> 5 to 25 sq in", "fraction": "1/8\"", "minHeightPt": 9.0, "minCapsPt": 12.6, "minMixedPt": 17.2 },
+    { "id": "t3", "maxSqIn": 100, "label": "> 25 to 100 sq in", "fraction": "3/16\"", "minHeightPt": 13.5, "minCapsPt": 18.8, "minMixedPt": 25.8 },
+    { "id": "t4", "maxSqIn": 400, "label": "> 100 to 400 sq in", "fraction": "1/4\"", "minHeightPt": 18.0, "minCapsPt": 25.1, "minMixedPt": 34.4 },
+    { "id": "t5", "maxSqIn": null, "label": "> 400 sq in", "fraction": "1/2\"", "minHeightPt": 36.0, "minCapsPt": 50.2, "minMixedPt": 68.8 }
+  ],
+  "species": {
+    "dog": { "label": "Dog", "boxTitle": "Pet Nutrition Facts", "profileName": "AAFCO Dog Food Nutrient Profiles" },
+    "cat": { "label": "Cat", "boxTitle": "Pet Nutrition Facts", "profileName": "AAFCO Cat Food Nutrient Profiles" },
+    "specialty_pet": { "label": "Specialty Pet (Rabbit/Bird/Small Mammal)", "boxTitle": "Specialty Pet Nutrition Facts", "profileName": "applicable specialty pet nutrient guidance" }
+  },
+  "adequacyStages": {
+    "adult_maintenance": { "label": "Adult Maintenance (Complete & Balanced)", "needsLargeDogClause": false, "isComplete": true },
+    "growth": { "label": "Growth / Puppy or Kitten (Complete & Balanced)", "needsLargeDogClause": true, "isComplete": true },
+    "all_life_stages": { "label": "All Life Stages (Complete & Balanced)", "needsLargeDogClause": true, "isComplete": true },
+    "intermittent": { "label": "Intermittent or Supplemental Feeding Only (Treats / Toppers)", "needsLargeDogClause": false, "isComplete": false }
+  },
+  "adequacyMethods": {
+    "formulation": "Nutrient Profile Formulation",
+    "feeding_trial": "AAFCO Animal Feeding Tests"
+  },
+  "entityQualifiers": [
+    { "id": "manufactured_by", "label": "Manufactured by (actual manufacturer)", "prefix": "Manufactured by" },
+    { "id": "manufactured_for", "label": "Manufactured for (co-packed / private label)", "prefix": "Manufactured for" },
+    { "id": "distributed_by", "label": "Distributed by (distributor)", "prefix": "Distributed by" }
+  ],
+  "safeHandlingIcons": [
+    { "id": "wash_hands", "title": "Wash Hands", "caption": "Wash hands after handling" },
+    { "id": "refrigerate", "title": "Refrigerate", "caption": "Refrigerate unused portion" },
+    { "id": "freeze", "title": "Keep Frozen", "caption": "Keep frozen until ready" },
+    { "id": "cool_dry", "title": "Cool & Dry", "caption": "Store in cool, dry place" },
+    { "id": "wash_bowls", "title": "Wash Bowls", "caption": "Wash bowls & utensils" }
+  ],
+  "prohibitedApprovalPatterns": [
+    "\\baafco\\s+(approved|certified|endorsed|verified|seal)\\b",
+    "\\bfda\\s+(approved|certified|endorsed)\\b"
+  ],
+  "prohibitedDrugTerms": [
+    "cures", "cure", "prevents", "prevent",
+    "heals", "heal", "arthritis", "cancer", "diabetes", "kidney disease",
+    "renal failure", "uti", "urinary tract infection", "hip dysplasia",
+    "allergy relief", "anti-inflammatory", "eliminates pain"
+  ],
+  "prohibitedDrugPatterns": [
+    "\\b(?:treats?|treating)\\s+(?:disease|illness|pain|arthritis|cancer|diabetes|allergies|allergy|infections?|inflammation|anxiety|uti|diarrhea|skin\\s+conditions?|joint\\s+pain|symptoms?)\\b",
+    "\\bto\\s+treat\\b"
+  ]
+}

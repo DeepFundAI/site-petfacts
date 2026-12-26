@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "fontPresets": [
+    { "id": "standard", "label": "Standard (14 pt Title / 7 pt Body)", "titlePt": 14.0, "bodyPt": 7.0, "subPt": 6.2 },
+    { "id": "large", "label": "Large (16 pt Title / 8 pt Body)", "titlePt": 16.0, "bodyPt": 8.0, "subPt": 7.0 },
+    { "id": "compact", "label": "Compact Minimum (12 pt Title / 6 pt Body)", "titlePt": 12.0, "bodyPt": 6.0, "subPt": 6.0 }
+  ],
+  "templates": [
+    {
+      "id": "3x4",
+      "name": "3\" x 4\" Pouch / Treat Panel",
+      "shortLabel": "3\"x4\" Pouch",
+      "widthIn": 3.0,
+      "heightIn": 4.0,
+      "widthPt": 216,
+      "heightPt": 288,
+      "marginPt": 10,
+      "isMultiUp": false,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "id": "3.5x5",
+      "name": "3.5\" x 5\" Bag Panel",
+      "shortLabel": "3.5\"x5\" Bag",
+      "widthIn": 3.5,
+      "heightIn": 5.0,
+      "widthPt": 252,
+      "heightPt": 360,
+      "marginPt": 11,
+      "isMultiUp": false,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "id": "4x6",
+      "name": "4\" x 6\" Standard Bag / Thermal",
+      "shortLabel": "4\"x6\" Standard",
+      "widthIn": 4.0,
+      "heightIn": 6.0,
+      "widthPt": 288,
+      "heightPt": 432,
+      "marginPt": 12,
+      "isMultiUp": false,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "id": "letter-multiup",
+      "name": "US Letter 8.5\" x 11\" (2-Up + 6\"/150mm Rulers)",
+      "shortLabel": "US Letter 2-Up",
+      "widthIn": 8.5,
+      "heightIn": 11.0,
+      "widthPt": 612,
+      "heightPt": 792,
+      "panelWidthPt": 264,
+      "panelHeightPt": 468,
+      "marginPt": 11,
+      "isMultiUp": true,
+      "columns": 2,
+      "rows": 1
+    }
+  ]
+}
